@@ -1,0 +1,242 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  color: white;
+}
+
+body {
+  background-color: #050D1A;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: solid 1px black;
+  background-color: #050D1A;
+}
+
+.navbar-logo {
+  width: 250px;
+  height: 100px;
+  margin: 20px 20px;
+}
+
+.navbar-right {
+  margin: 20px 20px;
+}
+
+.navbar-right a {
+  text-decoration: none;
+  color: #2bb4fc;
+  padding: 10px;
+}
+
+.btn-contactMe {
+  padding: 10px 20px;
+  border-radius: 8px;
+  background-color: #2bb4fc;
+  border: none;
+  color: white;
+}
+
+.contactForm{
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  height: 100vh;
+}
+
+
+
+.contactForm-left{
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 20px;
+}
+
+.getInTouch h2{
+  font-size: 40px;
+  font-weight: 700;
+  color: #2bb4fc;
+  margin-bottom: 5px;
+}
+
+.getInTouch hr{
+  width: 120px;
+  height: 5px;
+  background-color: #2bb4fc;
+  border: none;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+.contactInput{
+  width: 400px;
+  height: 50px;
+  border: none;
+  outline: none;
+  border-radius: 20px;
+  padding-left: 20px;
+  color: grey;
+}
+
+.contactInput:focus{
+  border: #2bb4fc 3px solid;
+}
+
+.contactForm-left textarea{
+  height: 140px;
+  padding-top: 15px;
+  color: grey;
+}
+
+.contactForm-left button{
+  padding: 10px 20px;
+  border-radius: 8px;
+  background-color: #2bb4fc;
+  border: none;
+}
+
+.contactForm-right img{
+  height: 400px;
+  width: 600px;
+}
+
+.footer2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px ;
+    border-top: solid 1px black;
+    background-color: #050D1A;
+}
+
+.footerLogo img{
+    width: 200px;
+    height: 75px;
+}
+
+.footerSocial img{
+    width: 40px;
+    height: 40px;
+    margin-left: 10px;
+}
+
+button,
+a {
+    cursor: pointer;
+}
+
+.submit:hover {
+    background-color: #1598E0;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(43, 180, 252, 0.25);
+}
+
+.btn-contactMe:hover {
+    background-color: #1598E0;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(43, 180, 252, 0.25);
+}
+
+.navbar-home:hover {
+    color: #218ec9;
+}
+
+.navbar-seeMyCV:hover {
+    color: #218ec9;
+}
+
+@media screen and (max-width: 768px) {
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+  }
+  .navbar-logo {
+    width: 100px;
+    height: 40px;
+    margin-left: 25px;
+  }
+
+  .navbar-right {
+    margin: 10px 10px;
+  }
+
+  .navbar-right a {
+    font-size: 8px;
+  }
+
+  .btn-contactMe{
+    padding: 10px 20px;
+    font-size: 8px;
+  }
+
+  .contactForm-right img{
+    margin-top: 40px;
+    width: 300px;
+    height: 200px;
+  }
+
+  .contactForm{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .contactForm-left{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    margin-left: 0;
+  }
+
+  .contactForm-left input{
+    width: 300px;
+    height: 40px;
+  }
+
+  .contactForm-left textarea{
+    width: 300px;
+    height: 100px;
+  }
+
+  .contactForm-left h2{
+    font-size: 20px;
+  }
+
+   .footer2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-bottom:0;
+  }
+
+  .footerSocial{
+    margin-top: 10px;
+  }
+
+  .footerLogo img{
+    width: 150px;
+    height: 50px;
+  }
+
+  .footerSocial img{
+    width: 30px;
+    height: 30px;
+    margin-left: 5px;
+  }
+}
