@@ -1,55 +1,97 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Contact Me</title>
-    <link rel="stylesheet" href="assets/CSS/contact.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    <link rel="icon" href="assets/images/Logo monogramma ML bianco e ciano.png" type="image/x-icon">
-</head>
-<body>
-    <nav class="navbar">
-        <a href="index.html"
-          ><img
-            src="assets/images/Logo tipografico Mansour Lahham.png"
-            class="navbar-logo"
-            alt="Logo-NavBar-Mansour"
-        /></a>
-        <div class="navbar-right">
-          <a href="index.html" class="navbar-home">Home</a>
-          <a href="cv.html" class="navbar-seeMyCV">See My CV</a>
-          <a href="contact.html"
-            ><button type="button" class="btn-contactMe">Contact Me</button></a
+    <link rel="stylesheet" href="assets/CSS/contact.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link
+      rel="icon"
+      href="assets/images/Logo monogramma ML bianco e ciano.png"
+      type="image/png"
+    />
+  </head>
+  <body>
+    <nav class="navbar" aria-label="Navigazione principale">
+      <a href="index.html"
+        ><img
+          src="assets/images/Logo tipografico Mansour Lahham.png"
+          class="navbar-logo"
+          alt="Logo Mansour Lahham"
+      /></a>
+      <ul class="navbar-right">
+        <li><a href="index.html" class="navbar-home">Home</a></li>
+        <li><a href="Cv.html" class="navbar-seeMyCV">See My CV</a></li>
+        <li>
+          <a href="Contact.html" class="btn-contactMe" aria-current="page"
+            >Contact Me</a
           >
-        </div>
-      </nav>
-      <main class="contactForm">
-        <div class="contactForm-left">
+        </li>
+      </ul>
+    </nav>
+    <main class="contactForm">
+      <form class="contactForm-left" action="#" method="POST">
         <div class="getInTouch">
-          <h2>Get In Touch</h2>
-          <hr>
+          <h1>Get In Touch</h1>
+          <hr />
         </div>
-          <input type="name" name="name" placeholder="Your name" class="contactInput" required>
-          <input type="email" name="email" placeholder="Your email" class="contactInput" required>
-          <textarea name="message"  placeholder="Your message" class="contactInput" required></textarea>
-          <button type="submit" class="submit">Submit</button>
-        </div>
-        <div class="contactForm-right">
-          <img src="assets/images/IMG-FORM-CONTACT.png" alt="form-contact-image">
-        </div>
-      </main>
+        <label for="name" class="sr-only">Your name</label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Your name"
+          class="contactInput"
+          required
+        />
+        <label for="email" class="sr-only">Your email</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Your email"
+          class="contactInput"
+          required
+        />
+        <label for="message" class="sr-only">Your message</label>
+        <textarea
+          id="message"
+          name="message"
+          placeholder="Your message"
+          class="contactInput"
+          required
+        ></textarea>
+        <button type="submit" class="submit">Submit</button>
+      </form>
+      <div class="contactForm-right">
+        <img
+          src="assets/images/IMG-FORM-CONTACT.png"
+          alt="Illustrazione del modulo di contatto"
+        />
+      </div>
+    </main>
     <footer class="footer2">
-<div class="footerLogo">
-   <img src="assets/images/Logo tipografico Mansour Lahham.png" alt="">
-</div>
-<div class="footerRights">
-  <p>© 2026 Mansour Lahham. All rights reserved.</p>
-</div>
-<div class="footerSocial">
-  <a href=""><img src="assets/images/001-linkedin.png" alt=""></a>
-  <a href=""><img src="assets/images/002-github.png" alt=""></a>
-</div>
-</footer>
-</body>
+      <div class="footerLogo">
+        <img
+          src="assets/images/Logo tipografico Mansour Lahham.png"
+          alt="Logo Mansour Lahham"
+        />
+      </div>
+      <div class="footerRights">
+        <p>© 2026 Mansour Lahham. All rights reserved.</p>
+      </div>
+      <div class="footerSocial">
+        <a href="https://www.linkedin.com/in/mansour-eduardo-lahham-23386a328/" target="_blank"
+          ><img src="assets/images/001-linkedin.png" alt="LinkedIn"
+        /></a>
+        <a href="https://github.com/mansourlahham14" target="_blank"
+          ><img src="assets/images/002-github.png" alt="GitHub"
+        /></a>
+      </div>
+    </footer>
+  </body>
 </html>

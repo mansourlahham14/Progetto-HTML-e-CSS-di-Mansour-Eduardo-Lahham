@@ -10,7 +10,7 @@
 }
 
 body {
-  background-color: #050D1A;
+  background-color: #050d1a;
 }
 
 .navbar {
@@ -18,7 +18,7 @@ body {
   justify-content: space-between;
   align-items: center;
   border-bottom: solid 1px black;
-  background-color: #050D1A;
+  background-color: #050d1a;
 }
 
 .navbar-logo {
@@ -28,6 +28,10 @@ body {
 }
 
 .navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  list-style: none;
   margin: 20px 20px;
 }
 
@@ -42,123 +46,108 @@ body {
   border-radius: 8px;
   background-color: #2bb4fc;
   border: none;
+}
+
+.navbar-right .btn-contactMe {
+  display: inline-block;
   color: white;
+  padding: 10px 20px;
+  margin: 0 10px;
+  font-size: 13.333px;
 }
 
-.cvPage{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    padding: 30px 30px;
-    background: url(images/Sfondo\ tecnologico\ neon\ blu\ CV-page.png);
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+.cvPage {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 30px;
 }
 
-.cvPage-Title{
+.cvPage-Title {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
 }
 
-.percorso{
+.percorso {
   font-weight: 700;
   font-size: 40px;
   margin-top: 30px;
 }
 
-.competenze{
-font-weight: 700;
+.competenze {
+  font-weight: 700;
   font-size: 40px;
   color: #2bb4fc;
   margin-bottom: 20px;
 }
 
-.cvPage-Title p{
+.cvPage-Title p {
   font-weight: 400;
   margin-bottom: 30px;
 }
 
-.cvPage h1{
-margin-bottom: 50px;
-color: #2bb4fc;
+.cvPage img {
+  height: 550px;
+  width: 385px;
+  margin-bottom: 20px;
 }
 
-
-.cvPage img{
-    height: 550px;
-    width: 385px;
-    margin-bottom: 20px;
-}
-
-.cvPage button{
+.btn-downloadCV {
+  display: inline-block;
   margin-top: 10px;
-    padding: 10px 20px;
+  padding: 10px 20px;
   border-radius: 8px;
   background-color: #2bb4fc;
   border: none;
-  
+  text-decoration: none;
+  font-size: 13.333px;
 }
 
-.fa-download{
-    margin-right: 5px;
+.fa-download {
+  margin-right: 5px;
 }
 
-.footer2{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 0 20px ;
-    border-top: solid 1px black;
-    background-color:  #050D1A;
+.footer2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  border-top: solid 1px black;
+  background-color: #050d1a;
 }
 
-.footerLogo img{
-    width: 200px;
-    height: 75px;
+.footerLogo img {
+  width: 200px;
+  height: 75px;
 }
 
-.footerSocial img{
-    width: 40px;
-    height: 40px;
-    margin-left: 10px;
+.footerSocial img {
+  width: 40px;
+  height: 40px;
+  margin-left: 10px;
 }
 
 button,
 a {
-    cursor: pointer;
+  cursor: pointer;
 }
 
-.btn-downloadCV:hover {
-    background-color: #1598E0;
-    transform: translateY(-2px);
-    box-shadow: 0 4px 12px rgba(43, 180, 252, 0.25);
-}
-
+.btn-downloadCV:hover,
 .btn-contactMe:hover {
-    background-color: #1598E0;
-    transform: translateY(-2px);
-    box-shadow: 0 4px 12px rgba(43, 180, 252, 0.25);
+  background-color: #1598e0;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(43, 180, 252, 0.25);
 }
 
-.navbar-home:hover {
-    color: #218ec9;
-}
-
+.navbar-home:hover,
 .navbar-seeMyCV:hover {
-    color: #218ec9;
+  color: #218ec9;
 }
 
 @media screen and (max-width: 768px) {
-  .navbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-
-  }
   .navbar-logo {
     width: 100px;
     height: 40px;
@@ -169,65 +158,54 @@ a {
     margin: 10px 10px;
   }
 
-  .navbar-right a {
+  .navbar-right a,
+  .navbar-right .btn-contactMe {
     font-size: 8px;
   }
 
-  .btn-contactMe{
-    padding: 10px 20px;
-    font-size: 8px;
-  }
-
-  .cvPage{
+  .cvPage {
     padding: 20px 20px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
     text-align: center;
   }
 
-  .cvPage-Title h2{
+  .cvPage-Title h1,
+  .cvPage-Title h2 {
     font-size: 20px;
   }
 
-  .cvPage-Title p{
+  .cvPage-Title p {
     font-size: 12px;
   }
 
-  .cvPage img{
+  .cvPage img {
     height: 300px;
     width: 200px;
   }
 
-  .btn-downloadCV{
+  .btn-downloadCV {
     padding: 10px 20px;
     font-size: 8px;
   }
 
-  .footer2{
-    display: flex;
+  .footer2 {
     flex-direction: column;
     justify-content: center;
-    align-items: center;
     text-align: center;
-    margin-bottom:0;
+    margin-bottom: 0;
   }
 
-  .footerSocial{
+  .footerSocial {
     margin-top: 10px;
   }
 
-  .footerLogo img{
+  .footerLogo img {
     width: 150px;
     height: 50px;
   }
 
-  .footerSocial img{
+  .footerSocial img {
     width: 30px;
     height: 30px;
     margin-left: 5px;
   }
-
-
 }

@@ -10,7 +10,7 @@
 }
 
 body {
-  background-color: #050D1A;
+  background-color: #050d1a;
 }
 
 .navbar {
@@ -18,7 +18,7 @@ body {
   justify-content: space-between;
   align-items: center;
   border-bottom: solid 1px black;
-  background-color: #050D1A;
+  background-color: #050d1a;
 }
 
 .navbar-logo {
@@ -28,6 +28,10 @@ body {
 }
 
 .navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  list-style: none;
   margin: 20px 20px;
 }
 
@@ -42,33 +46,38 @@ body {
   border-radius: 8px;
   background-color: #2bb4fc;
   border: none;
-  color: white;
 }
 
-.contactForm{
+.navbar-right .btn-contactMe {
+  display: inline-block;
+  color: white;
+  padding: 10px 20px;
+  margin: 0 10px;
+  font-size: 13.333px;
+}
+
+.contactForm {
   display: flex;
   justify-content: space-evenly;
   align-items: center;
   height: 100vh;
 }
 
-
-
-.contactForm-left{
+.contactForm-left {
   display: flex;
   flex-direction: column;
   align-items: start;
   gap: 20px;
 }
 
-.getInTouch h2{
+.getInTouch h1 {
   font-size: 40px;
   font-weight: 700;
   color: #2bb4fc;
   margin-bottom: 5px;
 }
 
-.getInTouch hr{
+.getInTouch hr {
   width: 120px;
   height: 5px;
   background-color: #2bb4fc;
@@ -77,7 +86,16 @@ body {
   margin-bottom: 20px;
 }
 
-.contactInput{
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.contactInput {
   width: 400px;
   height: 50px;
   border: none;
@@ -87,80 +105,66 @@ body {
   color: grey;
 }
 
-.contactInput:focus{
+.contactInput:focus {
   border: #2bb4fc 3px solid;
 }
 
-.contactForm-left textarea{
+.contactForm-left textarea {
   height: 140px;
   padding-top: 15px;
   color: grey;
 }
 
-.contactForm-left button{
+.contactForm-left button {
   padding: 10px 20px;
   border-radius: 8px;
   background-color: #2bb4fc;
   border: none;
 }
 
-.contactForm-right img{
+.contactForm-right img {
   height: 400px;
   width: 600px;
 }
 
-.footer2{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 0 20px ;
-    border-top: solid 1px black;
-    background-color: #050D1A;
+.footer2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  border-top: solid 1px black;
+  background-color: #050d1a;
 }
 
-.footerLogo img{
-    width: 200px;
-    height: 75px;
+.footerLogo img {
+  width: 200px;
+  height: 75px;
 }
 
-.footerSocial img{
-    width: 40px;
-    height: 40px;
-    margin-left: 10px;
+.footerSocial img {
+  width: 40px;
+  height: 40px;
+  margin-left: 10px;
 }
 
 button,
 a {
-    cursor: pointer;
+  cursor: pointer;
 }
 
-.submit:hover {
-    background-color: #1598E0;
-    transform: translateY(-2px);
-    box-shadow: 0 4px 12px rgba(43, 180, 252, 0.25);
-}
-
+.contactForm-left .submit:hover,
 .btn-contactMe:hover {
-    background-color: #1598E0;
-    transform: translateY(-2px);
-    box-shadow: 0 4px 12px rgba(43, 180, 252, 0.25);
+  background-color: #1598e0;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(43, 180, 252, 0.25);
 }
 
-.navbar-home:hover {
-    color: #218ec9;
-}
-
+.navbar-home:hover,
 .navbar-seeMyCV:hover {
-    color: #218ec9;
+  color: #218ec9;
 }
 
 @media screen and (max-width: 768px) {
-  .navbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-
-  }
   .navbar-logo {
     width: 100px;
     height: 40px;
@@ -171,70 +175,61 @@ a {
     margin: 10px 10px;
   }
 
-  .navbar-right a {
+  .navbar-right a,
+  .navbar-right .btn-contactMe {
     font-size: 8px;
   }
 
-  .btn-contactMe{
-    padding: 10px 20px;
-    font-size: 8px;
-  }
-
-  .contactForm-right img{
+  .contactForm-right img {
     margin-top: 40px;
     width: 300px;
     height: 200px;
   }
 
-  .contactForm{
-    display: flex;
+  .contactForm {
     flex-direction: column;
     justify-content: center;
     align-items: center;
   }
 
-  .contactForm-left{
-    display: flex;
-    flex-direction: column;
+  .contactForm-left {
     justify-content: center;
     align-items: center;
     margin-top: 20px;
     margin-left: 0;
   }
 
-  .contactForm-left input{
+  .contactForm-left input {
     width: 300px;
     height: 40px;
   }
 
-  .contactForm-left textarea{
+  .contactForm-left textarea {
     width: 300px;
     height: 100px;
   }
 
-  .contactForm-left h2{
+  .contactForm-left h1 {
     font-size: 20px;
   }
 
-   .footer2{
-    display: flex;
+  .footer2 {
     flex-direction: column;
     justify-content: center;
-    align-items: center;
     text-align: center;
-    margin-bottom:0;
+    margin-bottom: 0;
   }
 
-  .footerSocial{
+  .footerSocial {
     margin-top: 10px;
   }
 
-  .footerLogo img{
+  .footerLogo img {
     width: 150px;
     height: 50px;
   }
 
-  .footerSocial img{
+  .footerSocial img {
     width: 30px;
     height: 30px;
     margin-left: 5px;
